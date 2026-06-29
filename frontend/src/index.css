@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sidebar-bg: #0f0e22;
+  --color-gold-primary: #E2CD78;
+  --color-gold-border: #CBB355;
+  --color-gold-text: #846C00;
+  --color-gold-gradient-start: #E7D793;
+  --color-glass-bg: rgba(255, 255, 255, 0.34);
+  --color-white-border: rgba(255, 255, 255, 0.9);
+  
+  --font-inter: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-inter);
+    background-color: #f7f8f9;
+  }
+}
